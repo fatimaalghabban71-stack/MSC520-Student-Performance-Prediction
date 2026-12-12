@@ -1,0 +1,3 @@
+# AI Assistance Declaration
+
+I used ChatGPT for planning, code preparation and explanation, interpretation of results, reference checking and document preparation. I used Claude to review the package and draft explanatory text on predictor choice and why the MLP performed worse. That text was adapted into the report. E1–E5 were run in Google Colab and the results were exported. ChatGPT ran the standalone script and E6 in a separate CPU environment and compared the reproduced tables with the original results. No pretrained model was used. I am responsible for verifying the work, describing my actual contribution accurately and explaining the methods and results.

@@ -1,0 +1,196 @@
+(649, 33) duplicate complete rows: 0
+studytime     0
+failures      0
+traveltime    0
+schoolsup     0
+famsup        0
+paid          0
+activities    0
+higher        0
+internet      0
+dtype: int64 G3
+not at risk    549
+at risk        100
+Name: count, dtype: int64
+Development: 519 Test: 130
+           model  ...                                    best_parameters
+0          Dummy  ...                                                 {}
+1  Random Forest  ...  {'model__class_weight': 'balanced', 'model__ma...
+2            MLP  ...  {'model__alpha': 0.001, 'model__hidden_layer_s...
+
+[3 rows x 4 columns]
+/mnt/data/MSC520_Final/run_experiments.py:90: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(out/'confusion_matrices.png',dpi=180); plt.show()
+           model  accuracy  precision  ...  auroc  f1_ci_low  f1_ci_high
+0          Dummy     0.846      0.000  ...  0.500      0.000       0.000
+1  Random Forest     0.808      0.353  ...  0.722      0.114       0.512
+2            MLP     0.831      0.333  ...  0.606      0.000       0.348
+
+[3 rows x 8 columns]
+/mnt/data/MSC520_Final/run_experiments.py:93: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  ax.figure.tight_layout(); ax.figure.savefig(out/'model_comparison.png',dpi=180); plt.show()
+  group   n  at_risk_n  recall
+0     F  80         10     0.3
+1     M  50         10     0.3
+CV-selected model: Random Forest
+False negatives: 14
+False positives: 11
+Dummy - Fold 1 completed
+Dummy - Fold 2 completed
+Dummy - Fold 3 completed
+Dummy - Fold 4 completed
+Dummy - Fold 5 completed
+Random Forest - Fold 1 completed
+Random Forest - Fold 2 completed
+Random Forest - Fold 3 completed
+Random Forest - Fold 4 completed
+Random Forest - Fold 5 completed
+MLP - Fold 1 completed
+MLP - Fold 2 completed
+MLP - Fold 3 completed
+MLP - Fold 4 completed
+MLP - Fold 5 completed
+Logistic Regression - Fold 1 completed
+Logistic Regression - Fold 2 completed
+Logistic Regression - Fold 3 completed
+Logistic Regression - Fold 4 completed
+Logistic Regression - Fold 5 completed
+                    accuracy          ... average_precision        
+                        mean     std  ...              mean     std
+model                                 ...                          
+Dummy                 0.8459  0.0007  ...            0.1541  0.0007
+Logistic Regression   0.8131  0.0536  ...            0.5001  0.1550
+MLP                   0.7920  0.0673  ...            0.3215  0.1020
+Random Forest         0.8439  0.0443  ...            0.4536  0.1415
+
+[4 rows x 12 columns]
+Complete duplicate rows: 0
+Supplementary experiment completed.
+None - Fold 1 completed
+None - Fold 2 completed
+None - Fold 3 completed
+None - Fold 4 completed
+None - Fold 5 completed
+balanced - Fold 1 completed
+balanced - Fold 2 completed
+balanced - Fold 3 completed
+balanced - Fold 4 completed
+balanced - Fold 5 completed
+  class_weight  threshold  accuracy  ...  false_positives  true_positives   auroc
+0         None        0.3    0.8035  ...               59              37  0.7156
+1         None        0.4    0.8401  ...               33              30  0.7156
+2         None        0.5    0.8420  ...               24              22  0.7156
+3         None        0.6    0.8459  ...               18              18  0.7156
+4         None        0.7    0.8401  ...               13              10  0.7156
+5     balanced        0.3    0.4085  ...              295              68  0.7314
+6     balanced        0.4    0.7476  ...              101              50  0.7314
+7     balanced        0.5    0.8439  ...               48              47  0.7314
+8     balanced        0.6    0.8382  ...               37              33  0.7314
+9     balanced        0.7    0.8536  ...               12              16  0.7314
+
+[10 rows x 10 columns]
+/mnt/data/MSC520_Final/run_experiments.py:310: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E3 completed successfully.
+Feature importance - Fold 1 completed
+Feature importance - Fold 2 completed
+Feature importance - Fold 3 completed
+Feature importance - Fold 4 completed
+Feature importance - Fold 5 completed
+      feature    mean     std
+0    failures  0.1285  0.0947
+1      higher  0.0801  0.0692
+2   studytime  0.0185  0.0308
+3  traveltime  0.0063  0.0318
+4  activities  0.0010  0.0083
+5    internet -0.0013  0.0258
+6   schoolsup -0.0018  0.0109
+7        paid -0.0049  0.0166
+8      famsup -0.0063  0.0325
+/mnt/data/MSC520_Final/run_experiments.py:421: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E4 completed successfully.
+A - Early prediction Random Forest Fold 1 completed
+A - Early prediction Random Forest Fold 2 completed
+A - Early prediction Random Forest Fold 3 completed
+A - Early prediction Random Forest Fold 4 completed
+A - Early prediction Random Forest Fold 5 completed
+A - Early prediction Logistic Regression Fold 1 completed
+A - Early prediction Logistic Regression Fold 2 completed
+A - Early prediction Logistic Regression Fold 3 completed
+A - Early prediction Logistic Regression Fold 4 completed
+A - Early prediction Logistic Regression Fold 5 completed
+B - With G1 Random Forest Fold 1 completed
+B - With G1 Random Forest Fold 2 completed
+B - With G1 Random Forest Fold 3 completed
+B - With G1 Random Forest Fold 4 completed
+B - With G1 Random Forest Fold 5 completed
+B - With G1 Logistic Regression Fold 1 completed
+B - With G1 Logistic Regression Fold 2 completed
+B - With G1 Logistic Regression Fold 3 completed
+B - With G1 Logistic Regression Fold 4 completed
+B - With G1 Logistic Regression Fold 5 completed
+C - With G1 and G2 Random Forest Fold 1 completed
+C - With G1 and G2 Random Forest Fold 2 completed
+C - With G1 and G2 Random Forest Fold 3 completed
+C - With G1 and G2 Random Forest Fold 4 completed
+C - With G1 and G2 Random Forest Fold 5 completed
+C - With G1 and G2 Logistic Regression Fold 1 completed
+C - With G1 and G2 Logistic Regression Fold 2 completed
+C - With G1 and G2 Logistic Regression Fold 3 completed
+C - With G1 and G2 Logistic Regression Fold 4 completed
+C - With G1 and G2 Logistic Regression Fold 5 completed
+                                         accuracy  ... average_precision
+                                             mean  ...               std
+scenario             model                         ...                  
+A - Early prediction Logistic Regression   0.8131  ...            0.1550
+                     Random Forest         0.8439  ...            0.1415
+B - With G1          Logistic Regression   0.8807  ...            0.1487
+                     Random Forest         0.8864  ...            0.1717
+C - With G1 and G2   Logistic Regression   0.8922  ...            0.1513
+                     Random Forest         0.9076  ...            0.1316
+
+[6 rows x 12 columns]
+/mnt/data/MSC520_Final/run_experiments.py:573: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E5 completed successfully.
+E6 A: original nine Random Forest 1
+E6 A: original nine Random Forest 2
+E6 A: original nine Random Forest 3
+E6 A: original nine Random Forest 4
+E6 A: original nine Random Forest 5
+E6 A: original nine Logistic Regression 1
+E6 A: original nine Logistic Regression 2
+E6 A: original nine Logistic Regression 3
+E6 A: original nine Logistic Regression 4
+E6 A: original nine Logistic Regression 5
+E6 B: wider educational/demographic Random Forest 1
+E6 B: wider educational/demographic Random Forest 2
+E6 B: wider educational/demographic Random Forest 3
+E6 B: wider educational/demographic Random Forest 4
+E6 B: wider educational/demographic Random Forest 5
+E6 B: wider educational/demographic Logistic Regression 1
+E6 B: wider educational/demographic Logistic Regression 2
+E6 B: wider educational/demographic Logistic Regression 3
+E6 B: wider educational/demographic Logistic Regression 4
+E6 B: wider educational/demographic Logistic Regression 5
+E6 C: all non-grade candidates Random Forest 1
+E6 C: all non-grade candidates Random Forest 2
+E6 C: all non-grade candidates Random Forest 3
+E6 C: all non-grade candidates Random Forest 4
+E6 C: all non-grade candidates Random Forest 5
+E6 C: all non-grade candidates Logistic Regression 1
+E6 C: all non-grade candidates Logistic Regression 2
+E6 C: all non-grade candidates Logistic Regression 3
+E6 C: all non-grade candidates Logistic Regression 4
+E6 C: all non-grade candidates Logistic Regression 5
+                                                     accuracy         precision          recall              f1           auroc         average_precision        
+                                                         mean     std      mean     std    mean     std    mean     std    mean     std              mean     std
+scenario                         model                                                                                                                           
+A: original nine                 Logistic Regression   0.8131  0.0536    0.4303  0.1231  0.5375  0.1046  0.4754  0.1142  0.7794  0.0621            0.5001  0.1550
+                                 Random Forest         0.8439  0.0443    0.4992  0.1184  0.5875  0.1296  0.5386  0.1201  0.7249  0.0779            0.4536  0.1415
+B: wider educational/demographic Logistic Regression   0.7805  0.0632    0.3959  0.0925  0.7125  0.1218  0.5052  0.0970  0.8180  0.0663            0.5552  0.1836
+                                 Random Forest         0.7804  0.0484    0.3737  0.0783  0.5750  0.1027  0.4494  0.0780  0.8150  0.0553            0.5191  0.1328
+C: all non-grade candidates      Logistic Regression   0.7784  0.0388    0.3798  0.0557  0.6750  0.1202  0.4843  0.0699  0.7980  0.0741            0.4903  0.1708
+                                 Random Forest         0.8150  0.0511    0.4361  0.1121  0.5750  0.1355  0.4919  0.1117  0.8293  0.0588            0.5316  0.1239
+E6 completed successfully.

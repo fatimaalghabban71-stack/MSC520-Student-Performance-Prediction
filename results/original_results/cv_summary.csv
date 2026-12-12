@@ -1,0 +1,4 @@
+model,cv_f1,cv_f1_sd,best_parameters
+Dummy,0.0,0.0,{}
+Random Forest,0.5447993447993448,0.10670219773775334,"{'model__class_weight': 'balanced', 'model__max_depth': 4, 'model__n_estimators': 200}"
+MLP,0.2993617801720716,0.13183297117066825,"{'model__alpha': 0.001, 'model__hidden_layer_sizes': (32, 16)}"

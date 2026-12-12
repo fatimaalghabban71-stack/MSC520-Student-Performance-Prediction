@@ -1,0 +1,14 @@
+file,rows,max_abs_numeric_difference,non_numeric_match,match
+original_results/Dummy_cv.csv,1,0.0,True,True
+original_results/MLP_cv.csv,4,0.0,True,True
+original_results/Random_Forest_cv.csv,8,0.0,True,True
+original_results/cv_summary.csv,3,0.0,True,True
+original_results/group_recall.csv,2,0.0,True,True
+original_results/test_metrics.csv,3,0.0,True,True
+supplementary_results/feature_importance_folds.csv,45,0.0,True,True
+supplementary_results/feature_importance_summary.csv,9,0.0,True,True
+supplementary_results/nested_cv_folds.csv,20,0.0,True,True
+supplementary_results/nested_cv_summary.csv,4,0.0,True,True
+supplementary_results/prediction_scenario_folds.csv,30,0.0,True,True
+supplementary_results/prediction_scenario_summary.csv,6,0.0,True,True
+supplementary_results/threshold_analysis.csv,10,0.0,True,True

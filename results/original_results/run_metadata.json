@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scikit-learn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "sha256": "3fb408fe4b66d4cdb90ad4ec5e3fb6de94ba662d0471a3d46c03da483069f76b",
+  "features": [
+    "studytime",
+    "failures",
+    "traveltime",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "higher",
+    "internet"
+  ],
+  "rows": 649
+}
