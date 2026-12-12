@@ -32,16 +32,8 @@ Predict academic risk (G3 < 10/20) using candidate early predictors in the UCI P
 
 ## Limitations and attribution
 
+I developed this project for academic research rather than real-world deployment.
 
-The system is intended for academic research rather
-than real-world deployment.
+I used generative AI tools to assist with experimental planning, code generation, supplementary experiment execution, interpretation of results, literature review and preparation of the report and presentation.
 
-Generative AI tools assisted with experimental planning,
-code generation, supplementary experiment execution,
-result interpretation, literature verification and
-report and presentation drafting.
-
-No pretrained models were used. The MIT license applies
-only to eligible project code. Third-party materials
-retain their original terms.
-
+No pretrained models were used. The MIT license applies only to eligible project code. Third-party materials retain their original terms.
