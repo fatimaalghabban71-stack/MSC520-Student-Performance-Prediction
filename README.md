@@ -28,7 +28,6 @@ Predict academic risk (G3 < 10/20) using candidate early predictors in the UCI P
 - `report/`: technical report PDF and editable Word file.
 - `slides/`: presentation PDF and PowerPoint.
 - `data/README.md`: provenance, licensing and access instructions.
-- `docs/`: defense notes, references and submission checklist.
 
 ## Limitations and attribution
 
