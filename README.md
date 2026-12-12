@@ -32,8 +32,16 @@ Predict academic risk (G3 < 10/20) using candidate early predictors in the UCI P
 
 ## Limitations and attribution
 
-The system is intended for academic research rather than real-world deployment.
 
-Generative AI tools assisted with experimental planning, code development, execution of supplementary experiments, result interpretation, literature verification and document preparation. Further details are provided in `AI_ASSISTANCE.md`.
+The system is intended for academic research rather
+than real-world deployment.
 
-No pretrained models were used. The MIT license applies only to eligible project code. Third-party software, datasets, university marks and publications retain their original terms.
+Generative AI tools assisted with experimental planning,
+code generation, supplementary experiment execution,
+result interpretation, literature verification and
+report and presentation drafting.
+
+No pretrained models were used. The MIT license applies
+only to eligible project code. Third-party materials
+retain their original terms.
+
