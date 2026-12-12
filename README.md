@@ -13,6 +13,9 @@ Predict academic risk (G3 < 10/20) using candidate early predictors in the UCI P
 3. From the repository root, execute `python run_experiments.py --data data/student-por.csv --output runs/reproduction`. Choose a new output directory on each run. The script writes `runs/reproduction/original_results/` and `runs/reproduction/supplementary_results/`, never the archived `results/` directories.
 4. The Colab alternative is to upload `notebooks/student_performance.ipynb` and `student-por.csv`, choose CPU and execute in order. The notebook writes session-local `results/` and `supplementary_results/`, then exports both in a separate ZIP.
 5. Compare numeric tables with the archived `results/original_results/` and `results/supplementary_results/`. The standalone script completed E1–E6 in a separate CPU environment; 13 archived E1–E5 CSVs matched numerically excluding timing columns. See `results/reproduction/`.
+   
+The experiments run on a standard CPU using Python.
+No GPU or specialized hardware is required.
 
 ## Main findings
 - E1 independent test: RF F1 0.3243, recall 0.30, AUC 0.7225; MLP F1 0.1538; dummy F1 0.
