@@ -32,4 +32,5 @@ Predict academic risk (G3 < 10/20) using candidate early predictors in the UCI P
 
 ## Limitations and attribution
 Not deployment-ready. Read `AI_ASSISTANCE.md`. No pretrained models. The MIT license covers only project code to the extent the contributors hold rights; third-party software, data, university marks and publications retain their own terms.
+
 Generative AI tools assisted with experimental planning, code development, result interpretation, literature verification and document preparation. No pretrained models were used.
